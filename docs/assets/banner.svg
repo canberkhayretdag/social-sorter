@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400">
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16101f"/>
+      <stop offset="1" stop-color="#0c0c14"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.22" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#C13CFF" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#C13CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="400" fill="url(#wash)"/>
+  <rect width="1280" height="400" fill="url(#glow)"/>
+  <g transform="translate(110 104) scale(1.5)">
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF4D6D"/>
+      <stop offset="0.55" stop-color="#C13CFF"/>
+      <stop offset="1" stop-color="#5B5BFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#lg)"/>
+  <!-- four ranked bars, tallest first -->
+  <rect x="24" y="26" width="16" height="74" rx="5" fill="#fff"/>
+  <rect x="47" y="46" width="16" height="54" rx="5" fill="#fff" fill-opacity=".88"/>
+  <rect x="70" y="62" width="16" height="38" rx="5" fill="#fff" fill-opacity=".74"/>
+  <rect x="93" y="78" width="16" height="22" rx="5" fill="#fff" fill-opacity=".6"/>
+  <!-- sparkle: the top post -->
+  <path d="M96 22 C97.6 33 99 34.4 110 36 C99 37.6 97.6 39 96 50 C94.4 39 93 37.6 82 36 C93 34.4 94.4 33 96 22 Z" fill="#FFE066"/>
+  </g>
+  <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="350" y="178" fill="#ffffff" font-size="76" font-weight="800" letter-spacing="-2">Social Sorter</text>
+    <text x="352" y="228" fill="#b9b3c9" font-size="27" font-weight="500">Rank any profile's posts. Export what worked.</text>
+    <g font-size="19" font-weight="600" fill="#e9e4f5">
+      <rect x="352" y="262" width="128" height="40" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="416" y="288" text-anchor="middle">Instagram</text>
+      <rect x="492" y="262" width="56" height="40" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="520" y="288" text-anchor="middle">X</text>
+      <rect x="560" y="262" width="108" height="40" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="614" y="288" text-anchor="middle">TikTok</text>
+      <rect x="680" y="262" width="120" height="40" rx="20" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/>
+      <text x="740" y="288" text-anchor="middle">LinkedIn</text>
+    </g>
+  </g>
+</svg>

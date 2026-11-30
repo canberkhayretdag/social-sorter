@@ -1,0 +1,12 @@
+{
+  "name": "social-sorter-tests",
+  "private": true,
+  "license": "MIT",
+  "description": "jsdom tests for the Social Sorter content script",
+  "scripts": {
+    "test": "node smoke.test.js && node own.test.js && node li.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
